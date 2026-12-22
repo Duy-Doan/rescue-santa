@@ -1,0 +1,14 @@
+{
+ "music:menu": "music_menu.mp3",
+ "music:game": "music_game.mp3",
+ "music:game:catchGifts": "music_game_catchGifts.mp3",
+ "music:game:memory": "music_game_memory.mp3",
+ "music:game:emojiSong": "music_game_emojiSong.m4a",
+ "music:game:pipes": "music_game_pipes.wav",
+ "music:game:towerQuiz": "music_game_towerQuiz.wav",
+ "music:game:bigFish": "music_game_bigFish.mp3",
+ "music:game:riddles": "music_game_riddles.mp3",
+ "music:game:pickLock": "music_game_pickLock.mp3",
+ "music:game:jumpBalloon": "music_game_jumpBalloon.mp3",
+ "music:game:slidePuzzle": "music_game_slidePuzzle.mp3"
+}
